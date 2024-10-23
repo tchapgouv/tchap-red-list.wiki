@@ -1,7 +1,5 @@
 ### Test de non-regression
 
-**Contexte**
-
 **Scenario 1**
 - userA - homeserver1: liste rouge
 - userB - homeserver1: pas sur liste rouge
