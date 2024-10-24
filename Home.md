@@ -1,3 +1,8 @@
+### Troubleshoot
+Pour voir les logs specifiques au module :
+`sudo tail -f /mnt/logs/synapse/matrix-synapse.log | grep tchap_red_list`
+`sudo tail -f /mnt/logs/synapse/matrix-synapse_background_worker.log | grep tchap_red_list`
+
 ### Test de non-regression
 
 **Scenario 1**
